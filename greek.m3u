@@ -1,5 +1,32 @@
 #EXTM3U url-tvg="https://epg.greece.xmltv.eu/epg.xml"
 
+##### ===== Private National Channels ===== #####
+
+#EXTINF:-1 tvg-id="MegaChannel.gr" tvg-name="Mega News" tvg-logo="https://i.imgur.com/Z3k7iA0.png" group-title="Private",Mega News
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ANT1.gr" tvg-name="ANT1" tvg-logo="https://i.imgur.com/xDdVa9U.png" group-title="Private",ANT1
+https://lcdn.antennaplus.gr/r86d08d448885424196f6cd3ddc5d1489/eu-central-1/6415884360001/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="StarChannel.gr" tvg-name="Star" tvg-logo="https://i.imgur.com/Hp0stVQ.png" group-title="Private",Star
+https://livestar.siliconweb.com/starvod/star4/star4.m3u8
+
+#EXTINF:-1 tvg-id="StarChannel.gr" tvg-name="Star International" tvg-logo="https://i.imgur.com/Hp0stVQ.png" group-title="Private",Star International
+https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
+
+#EXTINF:-1 tvg-id="AlphaTV.gr" tvg-name="Alpha TV" tvg-logo="https://i.imgur.com/bAVGX0l.png" group-title="Private",Alpha TV
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="SKAI TV" tvg-logo="https://i.imgur.com/TSg7B8X.png" group-title="Private",SKAI TV
+http://skai-live.siliconweb.com/media/cambria4/index.m3u8
+
+#EXTINF:-1 tvg-id="OpenTV.gr" tvg-name="Open TV" tvg-logo="https://i.imgur.com/HzBmvPT.png" group-title="Private",Open TV
+https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MakedoniaTV.gr" tvg-name="Makedonia TV" tvg-logo="https://i.imgur.com/90iDHbQ.png" group-title="Private",Makedonia TV
+https://lcdn.antennaplus.gr/r444865966c0847fca53b9b0c133af7a9/eu-central-1/6415884360001/playlist_dvr.m3u8
+
+
 ##### ===== Public Channels ===== #####
 
 #EXTINF:-1 tvg-id="ERT1.gr" tvg-name="ERT 1" tvg-logo="https://i.imgur.com/WWMe8IY.png" group-title="Public",ERT 1
@@ -29,35 +56,6 @@ https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="RikSatTV.cy" tvg-name="RIK Sat" tvg-logo="https://i.imgur.com/9edlXHP.png" group-title="Public",RIK Sat
 https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 
-
-##### ===== Private National Channels ===== #####
-
-#EXTINF:-1 tvg-id="MEGATVHD.gr" tvg-name="Mega Channel" tvg-logo="https://i.imgur.com/TjLy6KT.png" group-title="Private",Mega Channel
-https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S86713049/gonOwuUacAxM/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MegaChannel.gr" tvg-name="Mega News" tvg-logo="https://i.imgur.com/Z3k7iA0.png" group-title="Private",Mega News
-https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ANT1.gr" tvg-name="ANT1" tvg-logo="https://i.imgur.com/xDdVa9U.png" group-title="Private",ANT1
-https://lcdn.antennaplus.gr/r86d08d448885424196f6cd3ddc5d1489/eu-central-1/6415884360001/playlist_dvr.m3u8
-
-#EXTINF:-1 tvg-id="StarChannel.gr" tvg-name="Star" tvg-logo="https://i.imgur.com/Hp0stVQ.png" group-title="Private",Star
-https://livestar.siliconweb.com/starvod/star4/star4.m3u8
-
-#EXTINF:-1 tvg-id="StarChannel.gr" tvg-name="Star International" tvg-logo="https://i.imgur.com/Hp0stVQ.png" group-title="Private",Star International
-https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
-
-#EXTINF:-1 tvg-id="AlphaTV.gr" tvg-name="Alpha TV" tvg-logo="https://i.imgur.com/bAVGX0l.png" group-title="Private",Alpha TV
-https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="SKAI TV" tvg-logo="https://i.imgur.com/TSg7B8X.png" group-title="Private",SKAI TV
-http://skai-live.siliconweb.com/media/cambria4/index.m3u8
-
-#EXTINF:-1 tvg-id="OpenTV.gr" tvg-name="Open TV" tvg-logo="https://i.imgur.com/HzBmvPT.png" group-title="Private",Open TV
-https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MakedoniaTV.gr" tvg-name="Makedonia TV" tvg-logo="https://i.imgur.com/90iDHbQ.png" group-title="Private",Makedonia TV
-https://lcdn.antennaplus.gr/r444865966c0847fca53b9b0c133af7a9/eu-central-1/6415884360001/playlist_dvr.m3u8
 
 
 ##### ===== Athens / Attica Regional ===== #####
